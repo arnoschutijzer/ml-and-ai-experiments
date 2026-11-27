@@ -1,0 +1,23 @@
+[project]
+name = "flux-klein"
+version = "0.1.0"
+description = "Local FLUX 3 Image Klein with its prompt upsampler"
+readme = "README.md"
+authors = [
+    { name = "Arno Schutijzer", email = "arno.schutijzer@protonmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "mflux==0.24.0",
+    "mlx-vlm==0.8.1",
+]
+
+[project.scripts]
+flux-klein = "flux_klein:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+environments = ["sys_platform == 'darwin'"]
